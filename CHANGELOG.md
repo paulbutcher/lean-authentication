@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.27.1] - 2026-12-03
+
+- Chore: bump dependencies.
+
 ## [0.27.0] - 2026-12-03
 
 - Breaking: re-exports `lean-libcrypto` 0.4.0 and `jose-libcrypto` 0.3.0, whose `ParamValue.int`, `ParamValue.uint`, `PssSaltLength.bytes`, `Kdf.derive` and `Cipher.Ctx.getOctets` take a proof that the value is in range; supply one where a literal does not.
