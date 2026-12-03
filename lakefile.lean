@@ -19,7 +19,7 @@ require leansqlite from git
   "https://github.com/leanprover/leansqlite" @ "v4.33.0"
 
 require leanpostgres from git
-  "https://github.com/paulbutcher/leanpostgres" @ "v0.9.0"
+  "https://github.com/paulbutcher/leanpostgres" @ "v0.10.0"
 
 require leancurl from git
   "https://github.com/paulbutcher/leancurl" @ "v0.4.0"
@@ -69,7 +69,7 @@ require html from git
   "https://github.com/paulbutcher/lean-html" @ "v0.15.3"
 
 require middleware from git
-  "https://github.com/paulbutcher/lean-middleware" @ "v0.22.1"
+  "https://github.com/paulbutcher/lean-middleware" @ "v0.22.2"
 
 /-- The submodules are globbed because `Authentication.Instances` is deliberately not imported by
 the root: importing it is what turns the default `Clock` and `RandomBytes` on. -/
