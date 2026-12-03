@@ -6,7 +6,7 @@ import Lake
 open System Lake DSL
 
 package authentication where
-  version := v!"0.26.1"
+  version := v!"0.27.0"
   leanOptions := #[
     ⟨`autoImplicit, false⟩,
     ⟨`relaxedAutoImplicit, false⟩,
@@ -41,7 +41,7 @@ confined to the federation targets (AUTH-6.11), so a consumer taking the magic l
 SQL backend, or the authorisation server links none of it.
 -/
 require «lean-libcrypto» from git
-  "https://github.com/paulbutcher/lean-libcrypto" @ "v0.3.0"
+  "https://github.com/paulbutcher/lean-libcrypto" @ "v0.4.0"
 
 /-
 JOSE, and the backend that gives it the elliptic curve half. `lean-jose` is pure Lean and holds the
@@ -52,7 +52,7 @@ require jose from git
   "https://github.com/paulbutcher/lean-jose" @ "v0.3.1"
 
 require «jose-libcrypto» from git
-  "https://github.com/paulbutcher/jose-libcrypto" @ "v0.2.1"
+  "https://github.com/paulbutcher/jose-libcrypto" @ "v0.3.0"
 
 require leanaws from git
   "https://github.com/paulbutcher/lean-aws" @ "v0.4.1"
