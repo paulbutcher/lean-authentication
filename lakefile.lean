@@ -13,7 +13,7 @@ package authentication where
     ⟨`warningAsError, true⟩]
 
 require json from git
-  "https://github.com/paulbutcher/lean-json" @ "v0.4.0"
+  "https://github.com/paulbutcher/lean-json" @ "v0.5.0"
 
 require leansqlite from git
   "https://github.com/leanprover/leansqlite" @ "v4.33.0"
@@ -49,13 +49,13 @@ algorithm allowlist in its `Policy`, so a token never selects the means of its o
 (AUTH-6.5); `jose-libcrypto` supplies ES256 and the private key operations, over the binding below.
 -/
 require jose from git
-  "https://github.com/paulbutcher/lean-jose" @ "v0.3.1"
+  "https://github.com/paulbutcher/lean-jose" @ "v0.4.0"
 
 require «jose-libcrypto» from git
-  "https://github.com/paulbutcher/jose-libcrypto" @ "v0.3.0"
+  "https://github.com/paulbutcher/jose-libcrypto" @ "v0.4.0"
 
 require leanaws from git
-  "https://github.com/paulbutcher/lean-aws" @ "v0.4.1"
+  "https://github.com/paulbutcher/lean-aws" @ "v0.5.0"
 
 /-
 The HTTP integration target's dependencies, and only its (AUTH-2.3). `lean-forms` and `lean-htmx`
